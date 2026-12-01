@@ -6,34 +6,36 @@
     <title>JSIT Lampung - Jaringan Sekolah Islam Terpadu Wilayah Lampung</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Portal Resmi Jaringan Sekolah Islam Terpadu (JSIT) Indonesia Wilayah Lampung. Wadah kolaborasi, peningkatan mutu pendidik, dan sinergi Sekolah Islam Terpadu di Provinsi Lampung.">
-    <meta name="keywords" content="JSIT Lampung, Jaringan Sekolah Islam Terpadu, Sekolah Islam Terpadu Lampung, Pelatihan Guru SIT, Berita Pendidikan Lampung, JSIT Indonesia">
-    <meta name="author" content="JSIT Wilayah Lampung">
-    <meta name="robots" content="index, follow">
+    <meta name="description" content="Portal Resmi Pengurus Wilayah Jaringan Sekolah Islam Terpadu (JSIT) Indonesia Wilayah Lampung. Wadah kolaborasi dan peningkatan mutu Sekolah Islam Terpadu.">
+    <meta name="keywords" content="JSIT Lampung, Jaringan Sekolah Islam Terpadu, Sekolah Islam Terpadu Lampung, Pelatihan Guru, Berita Pendidikan, JSIT Wilayah Lampung, Guru Lampung">
+    <meta name="author" content="JSIT Lampung">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-    <!-- Open Graph -->
+    <!-- Open Graph / Social Media Preview Tags -->
     <meta property="og:locale" content="id_ID">
     <meta property="og:type" content="website">
     <meta property="og:title" content="JSIT Lampung - Jaringan Sekolah Islam Terpadu Wilayah Lampung">
-    <meta property="og:description" content="Wadah kolaborasi, peningkatan mutu pendidik, dan sinergi Sekolah Islam Terpadu di seluruh Provinsi Lampung.">
+    <meta property="og:description" content="Portal Resmi Pengurus Wilayah Jaringan Sekolah Islam Terpadu (JSIT) Indonesia Wilayah Lampung.">
+    <meta property="og:site_name" content="JSIT Lampung">
     <meta property="og:image" content="assets/images/logo-jsit-lampung.png">
 
-    <!-- Favicon & Fonts -->
+    <!-- Favicon Integration -->
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-
-    <!-- Immediate Theme Script (Prevent FOUC) -->
+    
+    <!-- Immediate Theme Initialization Script to Prevent FOUC -->
     <script>
-        (function () {
-            function getAutoTheme() {
+        (function(){
+            function getAutoTheme(){
                 var h = new Date().getHours();
-                if (h >= 5 && h < 11) return 'pagi';
-                if (h >= 11 && h < 16) return 'siang';
-                if (h >= 16 && h < 19) return 'sore';
+                if(h >= 5 && h < 11) return 'pagi';
+                if(h >= 11 && h < 16) return 'siang';
+                if(h >= 16 && h < 19) return 'sore';
                 return 'malam';
             }
             var mode = localStorage.getItem('jsit_lampung_theme_mode') || 'auto';
@@ -43,70 +45,118 @@
         })();
     </script>
 
-    <!-- Main Stylesheet -->
+    <!-- Main CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
     <div class="container header-inner">
-        <a href="index.html" class="logo-wrap" style="display:flex; align-items:center; gap:12px;">
-            <img src="assets/images/logo-jsit-lampung.png" alt="Logo JSIT Lampung" onerror="this.style.display='none'; document.getElementById('logoFallbackText').style.display='flex';">
-            <div id="logoFallbackText" style="display:none; align-items:center; gap:10px;">
-                <span style="width:40px; height:40px; border-radius:10px; background:var(--gold-accent); color:var(--navy-dark); display:flex; align-items:center; justify-content:center; font-weight:800; font-size:18px;">JL</span>
-                <div style="line-height:1.2;">
+        <!-- Brand Logo -->
+        <a href="index.html" class="logo-wrap">
+            <img src="assets/images/logo-jsit-lampung.png" alt="Logo JSIT Lampung" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+            <div id="logoFallback" style="display:none; align-items:center; gap:10px;">
+                <span style="width:42px; height:42px; border-radius:10px; background:var(--gold-accent); color:var(--navy-dark); display:flex; align-items:center; justify-content:center; font-family:'Plus Jakarta Sans',sans-serif; font-weight:800; font-size:18px;">JL</span>
+                <div style="line-height:1.15;">
                     <strong style="font-family:'Plus Jakarta Sans',sans-serif; font-size:16px; color:#fff; display:block;">JSIT LAMPUNG</strong>
-                    <span style="font-size:10px; color:var(--gold-accent); letter-spacing:0.5px;">WILAYAH LAMPUNG</span>
+                    <span style="font-size:10px; color:var(--gold-accent); font-weight:600; letter-spacing:0.5px;">WILAYAH LAMPUNG</span>
                 </div>
             </div>
         </a>
 
-        <!-- Desktop Navigation -->
+        <!-- Desktop Navigation Menu -->
         <ul class="nav-menu">
             <li class="has-dropdown">
-                <a href="#tentang">Tentang JSIT <i class="fa-solid fa-chevron-down dropdown-caret"></i></a>
+                <a href="#tentang">
+                    Tentang JSIT <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
                 <ul class="dropdown-menu">
                     <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Profil &amp; Sejarah</a></li>
                     <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Visi, Misi &amp; Tujuan</a></li>
                     <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Pengurus Wilayah Lampung</a></li>
                     <li><a href="#peta-sebaran"><i class="fa-solid fa-angle-right"></i> Pengurus Daerah (Kab/Kota)</a></li>
+                    <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Legalitas</a></li>
                 </ul>
             </li>
             <li class="has-dropdown">
-                <a href="#keanggotaan">Sekolah Anggota <i class="fa-solid fa-chevron-down dropdown-caret"></i></a>
+                <a href="#keanggotaan">
+                    Keanggotaan <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
                 <ul class="dropdown-menu">
+                    <li><a href="#gabung"><i class="fa-solid fa-angle-right"></i> Daftar Sekolah Anggota</a></li>
+                    <li><a href="#gabung"><i class="fa-solid fa-angle-right"></i> Login Anggota</a></li>
                     <li><a href="#peta-sebaran"><i class="fa-solid fa-angle-right"></i> Direktori SIT Lampung</a></li>
-                    <li><a href="#kontak"><i class="fa-solid fa-angle-right"></i> Pendaftaran Anggota Baru</a></li>
-                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Standar Mutu &amp; Lisensi SIT</a></li>
+                    <li><a href="#peta-sebaran"><i class="fa-solid fa-angle-right"></i> Cek Data Keanggotaan</a></li>
                 </ul>
             </li>
             <li class="has-dropdown">
-                <a href="#program">Program <i class="fa-solid fa-chevron-down dropdown-caret"></i></a>
+                <a href="#program">
+                    Program <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
                 <ul class="dropdown-menu">
                     <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Peningkatan Mutu Guru</a></li>
-                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Pembinaan Kepemimpinan</a></li>
-                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Pramuka SIT &amp; Kesiswaan</a></li>
+                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Standar Mutu &amp; Lisensi SIT</a></li>
+                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Pramuka SIT Lampung</a></li>
                     <li><a href="#program"><i class="fa-solid fa-angle-right"></i> JSIT Peduli Lampung</a></li>
+                    <li><a href="#karya"><i class="fa-solid fa-angle-right"></i> Publikasi &amp; Karya Guru</a></li>
                 </ul>
             </li>
-            <li><a href="#kegiatan">Kegiatan</a></li>
-            <li><a href="#berita">Berita</a></li>
-            <li><a href="#peta-sebaran">Sebaran Wilayah</a></li>
+            <li class="has-dropdown">
+                <a href="#peta-sebaran">
+                    Organisasi <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Pengurus Wilayah</a></li>
+                    <li><a href="#peta-sebaran"><i class="fa-solid fa-angle-right"></i> JSIT Daerah Kab/Kota</a></li>
+                    <li><a href="#gabung"><i class="fa-solid fa-angle-right"></i> Pembinaan Wilayah</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#berita">
+                    Informasi <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="#berita"><i class="fa-solid fa-angle-right"></i> Berita</a></li>
+                    <li><a href="#kegiatan"><i class="fa-solid fa-angle-right"></i> Kegiatan</a></li>
+                    <li><a href="#kegiatan"><i class="fa-solid fa-angle-right"></i> Agenda Wilayah</a></li>
+                    <li><a href="#berita"><i class="fa-solid fa-angle-right"></i> Siaran Pers</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#video">
+                    Media <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="#kegiatan"><i class="fa-solid fa-angle-right"></i> Galeri</a></li>
+                    <li><a href="#video"><i class="fa-solid fa-angle-right"></i> Video</a></li>
+                    <li><a href="#karya"><i class="fa-solid fa-angle-right"></i> Karya &amp; Publikasi</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a href="#kontak">
+                    Layanan <i class="fa-solid fa-chevron-down dropdown-caret"></i>
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a href="#gabung"><i class="fa-solid fa-angle-right"></i> SIM JSIT Lampung</a></li>
+                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Pendampingan Lisensi</a></li>
+                    <li><a href="#kontak"><i class="fa-solid fa-angle-right"></i> Buku Tamu &amp; Aspirasi</a></li>
+                </ul>
+            </li>
         </ul>
 
-        <!-- Header Actions -->
+        <!-- Action Header Items -->
         <div class="header-actions">
             <div class="theme-switcher-wrap" id="themeSwitcherWrap">
-                <button type="button" class="btn-theme-toggle" id="btnThemeToggle" onclick="toggleThemeDropdown(event)" title="Ubah Nuansa Tema">
+                <button type="button" class="btn-theme-toggle" id="btnThemeToggle" onclick="toggleThemeDropdown(event)" title="Ubah Nuansa Warna">
                     <i class="fa-solid fa-wand-magic-sparkles" id="themeToggleIcon"></i>
                     <span class="theme-badge" id="themeActiveLabel">Auto</span>
                 </button>
                 <div class="theme-dropdown-menu" id="themeDropdownMenu">
-                    <div class="theme-dropdown-header"><i class="fa-solid fa-palette"></i> Nuansa Waktu</div>
+                    <div class="theme-dropdown-header"><i class="fa-solid fa-palette"></i> Nuansa Warna JSIT Lampung</div>
                     <button type="button" class="theme-opt-btn" data-theme-opt="auto" onclick="selectThemeMode('auto')">
                         <span class="theme-opt-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
                         <span class="theme-opt-info">
-                            <span class="theme-opt-name">Otomatis</span>
+                            <span class="theme-opt-name">Auto</span>
                             <span class="theme-opt-desc" id="themeAutoDesc">Mengikuti jam lokal</span>
                         </span>
                         <i class="fa-solid fa-check theme-check-icon"></i>
@@ -145,22 +195,54 @@
     </div>
 </header>
 
-<!-- Mobile Drawer -->
+<!-- Mobile Navigation Drawer -->
 <div class="mobile-drawer-backdrop" id="drawerBackdrop" onclick="closeMobileDrawer()"></div>
 <div class="mobile-drawer" id="mobileDrawer">
     <div class="drawer-header">
-        <strong style="font-family:'Plus Jakarta Sans',sans-serif; color:var(--gold-accent);">JSIT LAMPUNG</strong>
+        <strong style="font-family:'Plus Jakarta Sans',sans-serif; color:var(--gold-accent); font-size:16px;">JSIT LAMPUNG</strong>
         <button type="button" class="btn-close-drawer" onclick="closeMobileDrawer()"><i class="fa-solid fa-xmark"></i></button>
     </div>
+    
     <ul class="mobile-menu-links">
-        <li><a href="#tentang" onclick="closeMobileDrawer()">Tentang JSIT Lampung</a></li>
-        <li><a href="#program" onclick="closeMobileDrawer()">Program Unggulan</a></li>
-        <li><a href="#kegiatan" onclick="closeMobileDrawer()">Kegiatan &amp; Agenda</a></li>
-        <li><a href="#berita" onclick="closeMobileDrawer()">Berita Terbaru</a></li>
-        <li><a href="#peta-sebaran" onclick="closeMobileDrawer()">Sebaran Wilayah</a></li>
+        <li class="mobile-has-sub">
+            <a href="javascript:void(0)" onclick="toggleMobileSub(this)" style="display: flex; justify-content: space-between; align-items: center;">
+                <span><i class="fa-solid fa-folder" style="width: 24px;"></i> Tentang JSIT</span>
+                <i class="fa-solid fa-chevron-down sub-icon" style="font-size: 12px; transition: transform 0.2s;"></i>
+            </a>
+            <ul class="mobile-sub-menu" style="display: none; padding-left: 20px; list-style: none; margin-top: 6px;">
+                <li><a href="#tentang" onclick="closeMobileDrawer()" style="font-size: 13px;"><i class="fa-solid fa-angle-right"></i> Profil &amp; Sejarah</a></li>
+                <li><a href="#tentang" onclick="closeMobileDrawer()" style="font-size: 13px;"><i class="fa-solid fa-angle-right"></i> Pengurus Wilayah</a></li>
+                <li><a href="#peta-sebaran" onclick="closeMobileDrawer()" style="font-size: 13px;"><i class="fa-solid fa-angle-right"></i> JSIT Daerah Kab/Kota</a></li>
+            </ul>
+        </li>
+        <li><a href="#program" onclick="closeMobileDrawer()"><i class="fa-solid fa-graduation-cap" style="width: 24px;"></i> Program Unggulan</a></li>
+        <li><a href="#kegiatan" onclick="closeMobileDrawer()"><i class="fa-solid fa-calendar-check" style="width: 24px;"></i> Kegiatan &amp; Agenda</a></li>
+        <li><a href="#berita" onclick="closeMobileDrawer()"><i class="fa-solid fa-newspaper" style="width: 24px;"></i> Berita Terbaru</a></li>
+        <li><a href="#peta-sebaran" onclick="closeMobileDrawer()"><i class="fa-solid fa-map-location-dot" style="width: 24px;"></i> Sebaran Wilayah</a></li>
     </ul>
-    <div class="drawer-footer">
-        <a href="#kontak" onclick="closeMobileDrawer()" class="btn-cta-gold" style="width: 100%; justify-content: center;">
+
+    <div style="margin-top: auto; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; flex-direction: column; gap: 12px;">
+        <div style="font-size: 11px; font-weight: 700; color: var(--gold-accent); text-transform: uppercase; letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px;">
+            <i class="fa-solid fa-palette"></i> Nuansa Warna JSIT Lampung
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px;">
+            <button type="button" onclick="selectThemeMode('auto')" class="mobile-theme-chip" data-mobile-theme="auto" style="padding: 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 12px; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Auto
+            </button>
+            <button type="button" onclick="selectThemeMode('pagi')" class="mobile-theme-chip" data-mobile-theme="pagi" style="padding: 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 12px; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-sun-plant-wilt" style="color: #f3b23e;"></i> Pagi
+            </button>
+            <button type="button" onclick="selectThemeMode('siang')" class="mobile-theme-chip" data-mobile-theme="siang" style="padding: 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 12px; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-sun" style="color: #e5a93c;"></i> Siang
+            </button>
+            <button type="button" onclick="selectThemeMode('sore')" class="mobile-theme-chip" data-mobile-theme="sore" style="padding: 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 12px; font-family: inherit; cursor: pointer; display: flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-cloud-sun" style="color: #e09f3e;"></i> Sore
+            </button>
+            <button type="button" onclick="selectThemeMode('malam')" class="mobile-theme-chip" data-mobile-theme="malam" style="padding: 8px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 8px; color: #fff; font-size: 12px; font-family: inherit; cursor: pointer; grid-column: span 2; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                <i class="fa-solid fa-moon" style="color: #93c5fd;"></i> Malam
+            </button>
+        </div>
+        <a href="#gabung" onclick="closeMobileDrawer()" class="btn-cta-gold" style="width: 100%; justify-content: center; margin-top: 4px;">
             Gabung JSIT Lampung <i class="fa-solid fa-user-plus"></i>
         </a>
     </div>
@@ -171,56 +253,76 @@
     <div class="search-modal-box">
         <form onsubmit="handleSearch(event)" class="search-input-wrap">
             <i class="fa-solid fa-magnifying-glass"></i>
-            <input type="text" id="searchInput" class="search-input-field" placeholder="Cari berita, agenda pelatihan, atau sekolah anggota JSIT Lampung..." autocomplete="off">
-            <button type="button" class="search-close-btn" onclick="closeSearchModal()"><i class="fa-solid fa-xmark"></i></button>
+            <input type="text" id="searchInput" class="search-input-field" placeholder="Cari artikel berita, program, atau dokumen JSIT Lampung..." autocomplete="off">
+            <button type="button" class="search-close-btn" onclick="closeSearchModal()" title="Tutup (ESC)"><i class="fa-solid fa-xmark"></i></button>
         </form>
         <div class="search-hints">
             <div>
                 <strong>Pencarian Populer:</strong>
                 <div class="search-tags">
-                    <span class="search-tag" onclick="quickSearch('Mukerwil')">Mukerwil JSIT Lampung</span>
-                    <span class="search-tag" onclick="quickSearch('Pelatihan Guru')">Pelatihan Guru SIT</span>
-                    <span class="search-tag" onclick="quickSearch('Lisensi SIT')">Lisensi Mutu SIT</span>
+                    <span class="search-tag" onclick="quickSearch('Mukerwil')">Mukerwil</span>
+                    <span class="search-tag" onclick="quickSearch('Pelatihan')">Pelatihan Guru SIT</span>
+                    <span class="search-tag" onclick="quickSearch('Lisensi')">Lisensi Mutu SIT</span>
                     <span class="search-tag" onclick="quickSearch('Pramuka SIT')">Pramuka SIT</span>
                 </div>
             </div>
-            <div class="search-kbd-hint">Tekan <kbd>ESC</kbd> untuk keluar</div>
+            <div style="font-size: 11px; color: #94a3b8; align-self: flex-start;">Tekan <kbd style="background: #e2e8f0; padding: 2px 6px; border-radius: 4px; color: #334155;">ESC</kbd> untuk keluar</div>
         </div>
     </div>
 </div>
 
-<!-- Section 1: Hero Banner -->
+<!-- Lightbox Photo Gallery Modal Popup -->
+<div class="lightbox-modal-backdrop" id="lightboxModal" onclick="if(event.target === this) closeLightboxModal()">
+    <div class="lightbox-content-box">
+        <button type="button" class="lightbox-close-btn" onclick="closeLightboxModal()" title="Tutup (ESC)"><i class="fa-solid fa-xmark"></i></button>
+        <button type="button" class="lightbox-nav-btn lightbox-prev-btn" onclick="prevLightboxImage()" title="Foto Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+        <button type="button" class="lightbox-nav-btn lightbox-next-btn" onclick="nextLightboxImage()" title="Foto Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lightbox-img-wrap">
+            <img id="lightboxTargetImg" src="" alt="Galeri Foto JSIT Lampung">
+        </div>
+        <div class="lightbox-counter" id="lightboxCounter" style="color:#fff; margin-top:12px; font-size:13px;">Foto 1 dari 1</div>
+    </div>
+</div>
+
+<!-- Section 1: Premium Animated Hero Banner -->
 <section class="hero-banner" id="tentang">
     <div class="container hero-grid">
         <div class="hero-content">
             <div class="hero-live-badge">
                 <span class="pulse-dot"></span>
-                <span>Jaringan Sekolah Islam Terpadu Indonesia Wilayah Lampung</span>
+                <span>Jaringan Sekolah Islam Terpadu Wilayah Lampung</span>
             </div>
-            <h1>Bersinergi Membangun <span>Generasi Qur'ani</span> &amp; Berprestasi di Lampung</h1>
-            <p>JSIT Wilayah Lampung adalah wadah kolaborasi dan pemberdayaan Sekolah Islam Terpadu di Sai Bumi Ruwa Jurai untuk meningkatkan mutu pendidik, kepemimpinan sekolah, dan karakter peserta didik.</p>
+            <h1>Bersama Guru Membangun <span>Generasi Qur'ani</span> &amp; Berprestasi</h1>
+            <p>JSIT Lampung adalah wadah kolaborasi dan pemberdayaan bagi pendidik serta Sekolah Islam Terpadu di Provinsi Lampung untuk meningkatkan mutu dan memajukan pendidikan.</p>
             <div class="hero-buttons">
-                <a href="#program" class="btn-cta-navy">Jelajahi Program <i class="fa-solid fa-arrow-right"></i></a>
-                <a href="#peta-sebaran" class="btn-cta-gold">Sebaran SIT Lampung <i class="fa-solid fa-map-location-dot"></i></a>
+                <a href="#program" class="btn-cta-navy">
+                    Tentang JSIT Lampung <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#gabung" class="btn-cta-gold">
+                    Bergabung Sekarang <i class="fa-solid fa-user-plus"></i>
+                </a>
             </div>
         </div>
 
         <div class="hero-visual-area">
             <div class="hero-tech-orbit-wrap">
                 <div class="orbit-ring-dashed">
-                    <div class="orbit-node-icon node-top"><i class="fa-solid fa-book-quran"></i></div>
-                    <div class="orbit-node-icon node-bottom"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="orbit-node-icon node-top" title="Inovasi Pendidikan"><i class="fa-solid fa-book-quran"></i></div>
+                    <div class="orbit-node-icon node-bottom" title="Kompetensi Guru"><i class="fa-solid fa-graduation-cap"></i></div>
                 </div>
                 <div class="orbit-ring-outer">
-                    <div class="orbit-node-icon node-right"><i class="fa-solid fa-school"></i></div>
-                    <div class="orbit-node-icon node-left"><i class="fa-solid fa-users"></i></div>
+                    <div class="orbit-node-icon node-right" title="Sekolah Islam Terpadu"><i class="fa-solid fa-school"></i></div>
+                    <div class="orbit-node-icon node-left" title="Kolaborasi Pendidik"><i class="fa-solid fa-gear"></i></div>
                 </div>
                 <div class="orbit-ring-pulse"></div>
             </div>
 
             <div class="float-badge-1">
                 <i class="fa-solid fa-award"></i>
-                <div><strong>Sekolah Islam Terpadu</strong><span>Mutu &amp; Karakter Unggul</span></div>
+                <div>
+                    <strong>100% Guru Inovatif</strong>
+                    <span>Pengembangan Kompetensi</span>
+                </div>
             </div>
 
             <div class="float-badge-2">
@@ -229,12 +331,12 @@
             </div>
 
             <div class="hero-main-img-box">
-                <img src="assets/images/hero-jsit.jpg" alt="Pendidik JSIT Lampung Berkolaborasi" onerror="this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80'">
+                <img src="assets/images/hero-jsit.jpg" alt="Guru JSIT Lampung Berkolaborasi" onerror="this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80'">
             </div>
 
             <div class="hero-quote-card" id="heroQuoteCard">
                 <div class="hero-quote-content" id="heroQuoteContent">
-                    <p id="heroQuoteText">"Mendidik generasi dengan memadukan kecerdasan intelektual, kematangan emosional, dan kekuatan spiritual."</p>
+                    <p id="heroQuoteText">"Investasi dalam ilmu dan pengetahuan selalu memberikan hasil terbaik bagi masa depan bangsa."</p>
                     <span class="quote-author" id="heroQuoteAuthor">&mdash; JSIT Wilayah Lampung</span>
                 </div>
             </div>
@@ -242,50 +344,65 @@
     </div>
 </section>
 
-<!-- Section 2: 4 Feature Cards -->
+<!-- Section 2: 4 Feature Cards Grid -->
 <section class="features-section" id="program">
     <div class="container">
         <div class="features-grid">
             <div class="feature-card">
                 <div class="card-accent-bar"></div>
                 <span class="feature-num">01</span>
-                <div class="feature-icon-box"><div class="icon-inner-glow"></div><i class="fa-solid fa-graduation-cap"></i></div>
-                <h3>Peningkatan Mutu Pendidik</h3>
-                <p>Pelatihan pedagogik, sertifikasi guru SIT, workshop kurikulum terpadu, dan pengembangan kompetensi berkelanjutan.</p>
+                <div class="feature-icon-box">
+                    <div class="icon-inner-glow"></div>
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h3>Pengembangan Kompetensi</h3>
+                <p>Kanal pelatihan, workshop, dan seminar berkelanjutan untuk meningkatkan profesionalisme guru SIT di Lampung.</p>
                 <a href="#kegiatan" class="feature-link">
                     <span>Pelajari Selengkapnya</span>
                     <span class="link-arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
                 </a>
             </div>
+
             <div class="feature-card">
                 <div class="card-accent-bar"></div>
                 <span class="feature-num">02</span>
-                <div class="feature-icon-box"><div class="icon-inner-glow"></div><i class="fa-solid fa-users-gear"></i></div>
-                <h3>Sinergi &amp; Jaringan SIT</h3>
-                <p>Kolaborasi antar kepala sekolah, yayasan, dan pendidik di 15 Kabupaten/Kota se-Provinsi Lampung.</p>
-                <a href="#peta-sebaran" class="feature-link">
+                <div class="feature-icon-box">
+                    <div class="icon-inner-glow"></div>
+                    <i class="fa-solid fa-users-gear"></i>
+                </div>
+                <h3>Komunitas &amp; Kolaborasi</h3>
+                <p>Jaringan antar pendidik dan Sekolah Islam Terpadu di 15 Kab/Kota se-Lampung untuk saling berbagi praktik baik.</p>
+                <a href="#karya" class="feature-link">
                     <span>Pelajari Selengkapnya</span>
                     <span class="link-arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
                 </a>
             </div>
+
             <div class="feature-card">
                 <div class="card-accent-bar"></div>
                 <span class="feature-num">03</span>
-                <div class="feature-icon-box"><div class="icon-inner-glow"></div><i class="fa-solid fa-award"></i></div>
-                <h3>Standar Mutu &amp; Lisensi</h3>
-                <p>Pendampingan implementasi Standar Mutu Kekhasan Sekolah Islam Terpadu (SIT) untuk peningkatan kualitas layanan pendidikan.</p>
+                <div class="feature-icon-box">
+                    <div class="icon-inner-glow"></div>
+                    <i class="fa-solid fa-book-open-reader"></i>
+                </div>
+                <h3>Standar Mutu &amp; Publikasi</h3>
+                <p>Pendampingan lisensi mutu kekhasan SIT, artikel edukatif, serta publikasi karya tulis guru JSIT Lampung.</p>
                 <a href="#berita" class="feature-link">
                     <span>Pelajari Selengkapnya</span>
                     <span class="link-arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
                 </a>
             </div>
+
             <div class="feature-card">
                 <div class="card-accent-bar"></div>
                 <span class="feature-num">04</span>
-                <div class="feature-icon-box"><div class="icon-inner-glow"></div><i class="fa-solid fa-hand-holding-heart"></i></div>
+                <div class="feature-icon-box">
+                    <div class="icon-inner-glow"></div>
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </div>
                 <h3>JSIT Peduli &amp; Kesiswaan</h3>
-                <p>Program sosial kemanusiaan, pembinaan Pramuka SIT, serta pengembangan bakat dan prestasi siswa se-Lampung.</p>
-                <a href="#kegiatan" class="feature-link">
+                <p>Aksi sosial kemanusiaan, pembinaan Pramuka SIT, serta lomba prestasi peserta didik se-Provinsi Lampung.</p>
+                <a href="#peta-sebaran" class="feature-link">
                     <span>Pelajari Selengkapnya</span>
                     <span class="link-arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
                 </a>
@@ -294,14 +411,14 @@
     </div>
 </section>
 
-<!-- Section 3: Kegiatan Terbaru -->
+<!-- Section 3: Kegiatan Terbaru JSIT Lampung -->
 <section class="kegiatan-section" id="kegiatan">
     <div class="container">
         <div class="section-header-flex">
             <div>
-                <span class="section-badge-pill"><i class="fa-solid fa-calendar-check" style="color: var(--gold-accent);"></i> Agenda Wilayah</span>
+                <span class="section-badge-pill"><i class="fa-solid fa-calendar-check" style="color: var(--gold-accent);"></i> Agendakan Sekarang</span>
                 <h2 class="section-title">Kegiatan &amp; Agenda JSIT Lampung</h2>
-                <p class="section-subtitle">Pelatihan, musyawarah kerja, dan agenda peningkatan mutu pendidik SIT di Provinsi Lampung.</p>
+                <p class="section-subtitle">Pelatihan, workshop, dan agenda peningkatan kompetensi pendidik SIT di Lampung.</p>
             </div>
             <a href="#berita" class="section-link-more">Lihat Semua Kegiatan <i class="fa-solid fa-arrow-right"></i></a>
         </div>
@@ -309,9 +426,9 @@
         <div class="kegiatan-grid">
             <article class="kegiatan-card">
                 <div class="kegiatan-img-wrap">
-                    <span class="event-status-tag"><i class="fa-solid fa-bullhorn"></i> Agenda Wilayah</span>
+                    <span class="event-status-tag"><i class="fa-solid fa-bullhorn"></i> Siaran Pers</span>
                     <a href="#berita">
-                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Mukerwil JSIT Lampung" loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Musyawarah Kerja Wilayah JSIT Lampung" loading="lazy">
                     </a>
                 </div>
                 <div class="kegiatan-body">
@@ -319,17 +436,17 @@
                         <span><i class="fa-regular fa-calendar-days" style="color: var(--gold-accent);"></i> Bandar Lampung</span>
                         <span><i class="fa-regular fa-user" style="color: var(--gold-accent);"></i> Pengurus Wilayah</span>
                     </div>
-                    <h3><a href="#berita">Musyawarah Kerja Wilayah (Mukerwil) JSIT Indonesia Wilayah Lampung</a></h3>
-                    <p>Konsolidasi program kerja strategis bersama seluruh pengurus daerah kabupaten/kota dan pimpinan yayasan SIT se-Lampung...</p>
+                    <h3><a href="#berita" style="color: inherit;">Musyawarah Kerja Wilayah (Mukerwil) JSIT Indonesia Wilayah Lampung</a></h3>
+                    <p>Bandar Lampung — Pengurus Wilayah JSIT Lampung menggelar konsolidasi program kerja strategis bersama seluruh pengurus daerah...</p>
                     <a href="#berita" class="feature-link">Baca Selengkapnya <i class="fa-solid fa-angle-right"></i></a>
                 </div>
             </article>
 
             <article class="kegiatan-card">
                 <div class="kegiatan-img-wrap">
-                    <span class="event-status-tag"><i class="fa-solid fa-chalkboard-user"></i> Pelatihan</span>
+                    <span class="event-status-tag"><i class="fa-solid fa-newspaper"></i> Berita</span>
                     <a href="#berita">
-                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Workshop Kurikulum SIT" loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Workshop Kurikulum SIT Lampung" loading="lazy">
                     </a>
                 </div>
                 <div class="kegiatan-body">
@@ -337,26 +454,26 @@
                         <span><i class="fa-regular fa-calendar-days" style="color: var(--gold-accent);"></i> Provinsi Lampung</span>
                         <span><i class="fa-regular fa-user" style="color: var(--gold-accent);"></i> Bidang Mutu Guru</span>
                     </div>
-                    <h3><a href="#berita">Workshop Implementasi Pembelajaran Mendalam &amp; Kekhasan Kurikulum SIT</a></h3>
-                    <p>Peningkatan kapasitas guru PAUD, SD, SMP, dan SMA Islam Terpadu dalam merancang pembelajaran aktif dan bermakna...</p>
+                    <h3><a href="#berita" style="color: inherit;">Workshop Implementasi Pembelajaran Mendalam &amp; Kekhasan Kurikulum SIT</a></h3>
+                    <p>Lampung — Peningkatan kapasitas guru PAUD, SD, SMP, dan SMA Islam Terpadu dalam merancang pembelajaran aktif dan berkarakter...</p>
                     <a href="#berita" class="feature-link">Baca Selengkapnya <i class="fa-solid fa-angle-right"></i></a>
                 </div>
             </article>
 
             <article class="kegiatan-card">
                 <div class="kegiatan-img-wrap">
-                    <span class="event-status-tag"><i class="fa-solid fa-campground"></i> Kesiswaan</span>
+                    <span class="event-status-tag"><i class="fa-solid fa-calendar-check"></i> Kegiatan JSIT</span>
                     <a href="#berita">
-                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=600&q=80" alt="Kemah Ukhuwah SIT Lampung" loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=600&q=80" alt="Kemah Ukhuwah Wilayah JSIT Lampung" loading="lazy">
                     </a>
                 </div>
                 <div class="kegiatan-body">
                     <div class="kegiatan-meta">
                         <span><i class="fa-regular fa-calendar-days" style="color: var(--gold-accent);"></i> Lampung Selatan</span>
-                        <span><i class="fa-regular fa-user" style="color: var(--gold-accent);"></i> Sakoda Pramuka SIT</span>
+                        <span><i class="fa-regular fa-user" style="color: var(--gold-accent);"></i> Pramuka SIT Lampung</span>
                     </div>
-                    <h3><a href="#berita">Kemah Ukhuwah Wilayah (Kemwil) Pramuka SIT Lampung</a></h3>
-                    <p>Ajang pembentukan karakter kepemimpinan, kemandirian, dan persaudaraan antar peserta didik Sekolah Islam Terpadu se-Lampung...</p>
+                    <h3><a href="#berita" style="color: inherit;">Kemah Ukhuwah Wilayah (Kemwil) Pramuka SIT se-Provinsi Lampung</a></h3>
+                    <p>Lampung Selatan — Ribuan peserta didik dari berbagai Sekolah Islam Terpadu di Lampung mengikuti perkemahan ukhuwah...</p>
                     <a href="#berita" class="feature-link">Baca Selengkapnya <i class="fa-solid fa-angle-right"></i></a>
                 </div>
             </article>
@@ -364,19 +481,20 @@
     </div>
 </section>
 
-<!-- Section 4: Berita Asimetris -->
+<!-- Section 4: Scrollable Carousel Berita & Opini Pendidik -->
 <section class="berita-asym-section" id="berita">
     <div class="container">
         <div class="section-header-flex">
             <div>
-                <span class="section-badge-pill"><i class="fa-solid fa-newspaper" style="color: var(--blue-accent);"></i> Kabar Terkini</span>
-                <h2 class="section-title">Berita &amp; Aktivitas JSIT Lampung</h2>
+                <span class="section-badge-pill"><i class="fa-solid fa-newspaper" style="color: var(--blue-accent);"></i> Wawasan Edukasi</span>
+                <h2 class="section-title">Berita Terbaru &amp; Aktivitas Wilayah</h2>
                 <p class="section-subtitle">Pilih artikel di sebelah kanan untuk melihat rincian di sebelah kiri.</p>
             </div>
-            <a href="#berita" class="section-link-more">Indeks Berita <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#berita" class="section-link-more">Lihat Semua Berita <i class="fa-solid fa-arrow-right"></i></a>
         </div>
 
         <div class="berita-asym-grid">
+            <!-- Left Column: Featured Active Preview -->
             <article class="featured-article-card" id="newsMainCard">
                 <div class="featured-img-wrap">
                     <a href="#berita" id="mainNewsImgLink">
@@ -385,15 +503,16 @@
                 </div>
                 <div class="featured-body">
                     <span class="cat-pill" id="mainNewsCat"><i class="fa-solid fa-star"></i> Berita Utama</span>
-                    <h3 id="mainNewsTitle"><a href="#berita">JSIT Wilayah Lampung Perkuat Pendampingan Lisensi Mutu Sekolah Islam Terpadu di 15 Kabupaten/Kota</a></h3>
-                    <p id="mainNewsExcerpt">BANDAR LAMPUNG – Pengurus Wilayah JSIT Indonesia Lampung terus mendorong pemerataan standar mutu pendidikan Islam terpadu melalui program pendampingan akreditasi dan lisensi sekolah anggota di seluruh kabupaten dan kota...</p>
-                    <div class="featured-footer">
-                        <span id="mainNewsDate"><i class="fa-regular fa-calendar-days"></i> Bandar Lampung</span>
+                    <h3 id="mainNewsTitle"><a href="#berita" style="color: inherit;">JSIT Wilayah Lampung Perkuat Pendampingan Lisensi Mutu Sekolah Islam Terpadu di 15 Kabupaten/Kota</a></h3>
+                    <p id="mainNewsExcerpt">BANDAR LAMPUNG – Pengurus Wilayah JSIT Indonesia Lampung terus mendorong pemerataan standar mutu pendidikan Islam terpadu melalui program pendampingan akreditasi dan lisensi sekolah anggota...</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #f1f5f9; padding-top: 16px;">
+                        <span style="font-size: 12px; color: var(--text-muted);" id="mainNewsDate"><i class="fa-regular fa-calendar-days"></i> Bandar Lampung</span>
                         <a href="#berita" id="mainNewsLink" class="btn-cta-navy" style="padding: 8px 18px; font-size: 13px;">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
             </article>
-
+            
+            <!-- Right Column: Scrollable List -->
             <div class="scrollable-news-box">
                 <div class="scroll-box-header">
                     <h4><i class="fa-solid fa-list-ul" style="color: var(--gold-accent);"></i> Daftar Berita Lainnya</h4>
@@ -404,12 +523,14 @@
                          data-title="JSIT Wilayah Lampung Perkuat Pendampingan Lisensi Mutu Sekolah Islam Terpadu di 15 Kabupaten/Kota"
                          data-img="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80"
                          data-date="Bandar Lampung"
-                         data-excerpt="BANDAR LAMPUNG – Pengurus Wilayah JSIT Indonesia Lampung terus mendorong pemerataan standar mutu pendidikan Islam terpadu melalui program pendampingan akreditasi dan lisensi sekolah anggota di seluruh kabupaten dan kota..."
+                         data-excerpt="BANDAR LAMPUNG – Pengurus Wilayah JSIT Indonesia Lampung terus mendorong pemerataan standar mutu pendidikan Islam terpadu melalui program pendampingan akreditasi dan lisensi sekolah anggota..."
                          data-url="#berita"
                          onclick="selectNewsItem(this)" onmouseover="selectNewsItem(this)">
-                        <div class="scroll-item-thumb"><img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=300&q=80" alt="Berita 1"></div>
+                        <div class="scroll-item-thumb">
+                            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=300&q=80" alt="Berita 1">
+                        </div>
                         <div class="scroll-item-info">
-                            <h5>JSIT Wilayah Lampung Perkuat Pendampingan Lisensi Mutu SIT di 15 Kab/Kota</h5>
+                            <h5>JSIT Wilayah Lampung Perkuat Pendampingan Lisensi Mutu SIT di 15 Kabupaten/Kota</h5>
                             <div class="scroll-item-date"><i class="fa-regular fa-calendar-days"></i> Bandar Lampung</div>
                         </div>
                     </div>
@@ -418,10 +539,12 @@
                          data-title="Rakor Kepala Sekolah SIT se-Lampung Bahas Transformasi Digital dan Penguatan Literasi Siswa"
                          data-img="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80"
                          data-date="Kota Metro"
-                         data-excerpt="METRO – Para kepala sekolah jenjang SDIT, SMPIT, dan SMAIT di Provinsi Lampung berkumpul merumuskan strategi pemanfaatan teknologi pembelajaran dan penguatan budaya literasi..."
+                         data-excerpt="METRO – Para kepala sekolah jenjang SDIT, SMPIT, dan SMAIT di Provinsi Lampung berkumpul merumuskan strategi pemanfaatan teknologi pembelajaran..."
                          data-url="#berita"
                          onclick="selectNewsItem(this)" onmouseover="selectNewsItem(this)">
-                        <div class="scroll-item-thumb"><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=300&q=80" alt="Berita 2"></div>
+                        <div class="scroll-item-thumb">
+                            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=300&q=80" alt="Berita 2">
+                        </div>
                         <div class="scroll-item-info">
                             <h5>Rakor Kepala Sekolah SIT se-Lampung Bahas Transformasi Digital Sekolah</h5>
                             <div class="scroll-item-date"><i class="fa-regular fa-calendar-days"></i> Kota Metro</div>
@@ -432,10 +555,12 @@
                          data-title="JSIT Peduli Lampung Salurkan Bantuan Pendidikan dan Kemanusiaan untuk Masyarakat Terdampak Bencana"
                          data-img="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80"
                          data-date="Lampung Selatan"
-                         data-excerpt="LAMPUNG SELATAN – Melalui gerakan JSIT Peduli Lampung, donasi dari siswa, orang tua, dan guru SIT disalurkan langsung dalam bentuk paket pendidikan dan kebutuhan pokok..."
+                         data-excerpt="LAMPUNG SELATAN – Melalui gerakan JSIT Peduli Lampung, donasi dari siswa, orang tua, dan guru SIT disalurkan langsung dalam bentuk paket pendidikan..."
                          data-url="#berita"
                          onclick="selectNewsItem(this)" onmouseover="selectNewsItem(this)">
-                        <div class="scroll-item-thumb"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=300&q=80" alt="Berita 3"></div>
+                        <div class="scroll-item-thumb">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=300&q=80" alt="Berita 3">
+                        </div>
                         <div class="scroll-item-info">
                             <h5>JSIT Peduli Lampung Salurkan Bantuan Pendidikan dan Kemanusiaan</h5>
                             <div class="scroll-item-date"><i class="fa-regular fa-calendar-days"></i> Lampung Selatan</div>
@@ -446,10 +571,12 @@
                          data-title="Pembinaan Guru Al-Qur'an SIT Lampung Tingkatkan Standar Tahsin dan Tahfidz Peserta Didik"
                          data-img="https://images.unsplash.com/photo-1584286595398-a59f21d310f5?auto=format&fit=crop&w=800&q=80"
                          data-date="Lampung Tengah"
-                         data-excerpt="LAMPUNG TENGAH – Bidang Pembinaan Karakter JSIT Lampung menyelenggarakan standarisasi metode pembelajaran Al-Qur'an bagi koordinator dan guru tahfidz..."
+                         data-excerpt="LAMPUNG TENGAH – Bidang Pembinaan Karakter JSIT Lampung menyelenggarakan standarisasi metode pembelajaran Al-Qur'an bagi guru tahfidz..."
                          data-url="#berita"
                          onclick="selectNewsItem(this)" onmouseover="selectNewsItem(this)">
-                        <div class="scroll-item-thumb"><img src="https://images.unsplash.com/photo-1584286595398-a59f21d310f5?auto=format&fit=crop&w=300&q=80" alt="Berita 4"></div>
+                        <div class="scroll-item-thumb">
+                            <img src="https://images.unsplash.com/photo-1584286595398-a59f21d310f5?auto=format&fit=crop&w=300&q=80" alt="Berita 4">
+                        </div>
                         <div class="scroll-item-info">
                             <h5>Pembinaan Guru Al-Qur'an SIT Lampung Tingkatkan Standar Tahsin &amp; Tahfidz</h5>
                             <div class="scroll-item-date"><i class="fa-regular fa-calendar-days"></i> Lampung Tengah</div>
@@ -461,30 +588,37 @@
     </div>
 </section>
 
-<!-- Section 5: Video Highlight -->
-<section class="video-section">
+<!-- Section 5: Video Highlight & Dokumentasi Kegiatan -->
+<section class="video-section" id="video">
     <div class="container">
         <div class="video-grid">
             <div class="video-player-box">
-                <iframe id="mainProfileVideoIframe" src="https://www.youtube.com/embed/ScMzIvxBSi4" title="Video Dokumentasi JSIT Lampung" allowfullscreen loading="lazy"></iframe>
+                <iframe id="mainProfileVideoIframe" src="https://www.youtube.com/embed/ScMzIvxBSi4" title="Video Profil & Highlight JSIT Lampung" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
             </div>
             <div class="video-info-box">
-                <span class="cta-badge"><i class="fa-solid fa-circle-play"></i> Dokumentasi Kegiatan</span>
-                <h2>Geliat Sinergi &amp; Inovasi Sekolah Islam Terpadu Lampung</h2>
-                <p>Simak liputan kegiatan pelatihan pendidik, agenda kesiswaan, serta praktik baik pengelolaan Sekolah Islam Terpadu di berbagai kabupaten/kota di Lampung.</p>
+                <span class="cta-badge"><i class="fa-solid fa-circle-play"></i> Video Highlight</span>
+                <h2>Geliat Inovasi &amp; Pembelajaran Guru JSIT Lampung</h2>
+                <p>Simak dokumentasi kegiatan pelatihan, seminar wilayah, serta inspirasi karya guru pembelajar Sekolah Islam Terpadu dari seluruh penjuru Provinsi Lampung.</p>
                 <div class="video-playlist">
                     <div class="video-item active-video" onclick="playJsitVideo('ScMzIvxBSi4', this)">
                         <i class="fa-brands fa-youtube" style="color: #ef4444;"></i>
                         <div>
-                            <div class="video-item-title">Profil &amp; Highlight Kegiatan JSIT Lampung</div>
-                            <div class="video-item-sub">Klik untuk memutar tayangan profil</div>
+                            <div class="video-item-title">Profil &amp; Highlight JSIT Wilayah Lampung</div>
+                            <div class="video-item-sub">Klik untuk memutar video profil resmi JSIT Lampung</div>
                         </div>
                     </div>
                     <a href="https://www.youtube.com" target="_blank" class="video-item">
-                        <i class="fa-solid fa-circle-play"></i>
+                        <i class="fa-solid fa-circle-play" style="color: var(--gold-accent);"></i>
                         <div>
-                            <div class="video-item-title">Kanal Resmi JSIT Indonesia &amp; Wilayah Lampung</div>
-                            <div class="video-item-sub">Kunjungi saluran dokumentasi resmi</div>
+                            <div class="video-item-title">Kanal YouTube Resmi JSIT Lampung</div>
+                            <div class="video-item-sub">Kunjungi saluran dokumentasi resmi <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 10px;"></i></div>
+                        </div>
+                    </a>
+                    <a href="#program" class="video-item">
+                        <i class="fa-solid fa-graduation-cap" style="color: #60a5fa;"></i>
+                        <div>
+                            <div class="video-item-title">Portal Pelatihan Guru SIT Lampung</div>
+                            <div class="video-item-sub">Akses modul interaktif &amp; sertifikasi kompetensi</div>
                         </div>
                     </a>
                 </div>
@@ -493,38 +627,222 @@
     </div>
 </section>
 
-<!-- Section 6: Peta Sebaran Sekolah & Anggota JSIT Lampung -->
+<!-- Section 7: Full-Width Membership CTA Banner -->
+<section class="membership-cta-section" id="gabung">
+    <div class="container">
+        <div class="cta-box-content">
+            <span class="cta-badge"><i class="fa-solid fa-users"></i> Bergabunglah Sekarang</span>
+            <h2>Siap Tingkatkan Mutu Sekolah &amp; Kompetensi Pendidik Anda?</h2>
+            <p>Bergabunglah bersama 3.450+ Pendidik dan 142+ Sekolah Islam Terpadu di 15 Kabupaten/Kota se-Lampung. Nikmati akses pelatihan berkelanjutan, pendampingan lisensi mutu, serta jaringan kolaborasi pendidikan terbesar di Bumi Ruwa Jurai.</p>
+            <div class="cta-buttons">
+                <a href="#kontak" class="btn-cta-gold" style="padding: 14px 28px; font-size: 15px;">
+                    Daftar Anggota JSIT Lampung <i class="fa-solid fa-user-plus"></i>
+                </a>
+                <a href="#peta-sebaran" class="btn-cta-outline-white">
+                    Cek Data Sebaran Wilayah <i class="fa-solid fa-id-card"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 8: 3-Column Bottom Grid Section -->
+<section class="bottom-section" id="karya">
+    <div class="container">
+        <div class="bottom-grid">
+            <!-- Column 1: Card Karya Terbaru Guru JSIT Lampung -->
+            <div class="card-karya-white">
+                <div>
+                    <div class="karya-header">
+                        <h3><i class="fa-solid fa-graduation-cap" style="color: var(--gold-accent, #e5a93c);"></i> Karya Guru JSIT</h3>
+                        <a href="#karya">Lihat Semua <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="karya-list">
+                        <a href="#karya" class="karya-item">
+                            <div class="karya-thumb">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=300&auto=format&fit=crop" alt="Media Pembelajaran" loading="lazy">
+                            </div>
+                            <div class="karya-info">
+                                <span class="karya-cat-tag">Media Pembelajaran Digital</span>
+                                <h4>Modul Interaktif Matematika Terpadu Berbasis Nilai Keislaman</h4>
+                                <div class="karya-author">
+                                    <span>Tim Guru SDIT Bandar Lampung</span>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#karya" class="karya-item">
+                            <div class="karya-thumb">
+                                <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=300&auto=format&fit=crop" alt="Buku Karya Guru" loading="lazy">
+                            </div>
+                            <div class="karya-info">
+                                <span class="karya-cat-tag">Buku</span>
+                                <h4>Antologi Praktik Baik Pendidikan Karakter di Sekolah Islam Terpadu</h4>
+                                <div class="karya-author">
+                                    <span>Guru SMPIT Kota Metro</span>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#karya" class="karya-item">
+                            <div class="karya-thumb">
+                                <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?q=80&w=300&auto=format&fit=crop" alt="Panduan Tahfidz" loading="lazy">
+                            </div>
+                            <div class="karya-info">
+                                <span class="karya-cat-tag">Panduan Kurikulum</span>
+                                <h4>Panduan Muroja'ah Efektif &amp; Pembelajaran Al-Qur'an Era Digital</h4>
+                                <div class="karya-author">
+                                    <span>Koordinator Al-Qur'an Lampung</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div style="margin-top: 18px; border-top: 1px solid #f1f5f9; padding-top: 14px;">
+                    <a href="#karya" class="btn-cta-gold" style="width: 100%; justify-content: center; padding: 10px 16px; font-size: 13px; text-decoration: none;">
+                        Eksplorasi Karya Guru <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Card Kilas Berita & Update -->
+            <div class="card-news-white">
+                <div>
+                    <div class="news-header">
+                        <h3><i class="fa-solid fa-newspaper" style="color: var(--blue-accent);"></i> Kilas Berita &amp; Update</h3>
+                        <a href="#berita">Lihat Semua <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+
+                    <article class="news-item">
+                        <div class="news-thumb">
+                            <a href="#berita">
+                                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=300&q=80" alt="Mukerwil JSIT Lampung" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="news-info">
+                            <h4><a href="#berita">Musyawarah Kerja Wilayah (Mukerwil) JSIT Indonesia Wilayah Lampung</a></h4>
+                            <div class="news-date"><i class="fa-regular fa-calendar-days"></i> Bandar Lampung</div>
+                        </div>
+                    </article>
+                    <article class="news-item">
+                        <div class="news-thumb">
+                            <a href="#berita">
+                                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=300&q=80" alt="Workshop Guru SIT" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="news-info">
+                            <h4><a href="#berita">Workshop Implementasi Pembelajaran Mendalam &amp; Kekhasan Kurikulum SIT</a></h4>
+                            <div class="news-date"><i class="fa-regular fa-calendar-days"></i> Provinsi Lampung</div>
+                        </div>
+                    </article>
+                    <article class="news-item">
+                        <div class="news-thumb">
+                            <a href="#berita">
+                                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=300&q=80" alt="Kemwil Pramuka SIT" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="news-info">
+                            <h4><a href="#berita">Kemah Ukhuwah Wilayah (Kemwil) Pramuka SIT se-Provinsi Lampung</a></h4>
+                            <div class="news-date"><i class="fa-regular fa-calendar-days"></i> Lampung Selatan</div>
+                        </div>
+                    </article>
+                </div>
+
+                <div style="margin-top: 18px; border-top: 1px solid #f1f5f9; padding-top: 14px;">
+                    <a href="#berita" class="btn-cta-navy" style="width: 100%; justify-content: center; padding: 10px 16px; font-size: 13px; text-decoration: none;">
+                        Indeks Berita &amp; Informasi <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 3: Card JSIT Lampung dalam Angka -->
+            <div class="card-stats-navy">
+                <div>
+                    <h3 style="display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-pie" style="color: var(--gold-accent);"></i> JSIT Lampung dalam Angka</h3>
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <i class="fa-solid fa-users stat-icon"></i>
+                            <div>
+                                <div class="stat-number">3.450+</div>
+                                <div class="stat-label">Pendidik SIT</div>
+                            </div>
+                        </div>
+                        <div class="stat-box">
+                            <i class="fa-solid fa-school stat-icon"></i>
+                            <div>
+                                <div class="stat-number">142</div>
+                                <div class="stat-label">Sekolah Anggota</div>
+                            </div>
+                        </div>
+                        <div class="stat-box">
+                            <i class="fa-solid fa-map-location-dot stat-icon"></i>
+                            <div>
+                                <div class="stat-number">15</div>
+                                <div class="stat-label">Kabupaten / Kota</div>
+                            </div>
+                        </div>
+                        <div class="stat-box">
+                            <i class="fa-solid fa-calendar-check stat-icon"></i>
+                            <div>
+                                <div class="stat-number">120+</div>
+                                <div class="stat-label">Kegiatan Tahunan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 18px; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 14px; position: relative; z-index: 2;">
+                    <a href="#peta-sebaran" class="btn-cta-gold" style="width: 100%; justify-content: center; padding: 10px 16px; font-size: 13px; text-decoration: none;">
+                        Statistik Wilayah <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Section 9: Peta Sebaran Anggota JSIT Lampung (Interactive Leaflet Map) -->
 <section id="peta-sebaran" class="peta-sebaran-section">
     <div class="container">
         <div class="section-header-flex" style="flex-direction: column; align-items: center; text-align: center;">
             <div>
-                <span class="section-badge-pill"><i class="fa-solid fa-map-location-dot" style="color: var(--gold-accent);"></i> JANGKAUAN WILAYAH LAMPUNG</span>
-                <h2 class="section-title" style="margin-top: 6px;">Peta Sebaran Sekolah &amp; Pengurus Daerah JSIT Lampung</h2>
-                <p class="section-subtitle">Visualisasi sebaran jaringan Sekolah Islam Terpadu (SIT) di Kabupaten/Kota se-Provinsi Lampung</p>
+                <span class="section-badge-pill">
+                    <i class="fa-solid fa-map-location-dot" style="color: var(--gold-accent);"></i> JANGKAUAN WILAYAH LAMPUNG
+                </span>
+                <h2 class="section-title" style="margin-top: 6px;">Peta Sebaran Sekolah &amp; Anggota JSIT Lampung</h2>
+                <p class="section-subtitle">Visualisasi sebaran wilayah keanggotaan dan kepengurusan JSIT Daerah di seluruh Kabupaten/Kota se-Provinsi Lampung</p>
             </div>
         </div>
 
         <div class="peta-card-box">
             <div class="peta-stats-grid">
                 <div class="peta-stat-item">
-                    <div class="stat-icon-wrap icon-blue"><i class="fa-solid fa-map-pin"></i></div>
+                    <div class="stat-icon-wrap icon-blue">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
                     <div>
-                        <div class="peta-stat-label">Pengurus Daerah (Kab/Kota)</div>
+                        <div class="peta-stat-label">Total Lokasi Cabang</div>
                         <div class="peta-stat-val" id="total-lokasi">-</div>
                     </div>
                 </div>
+
                 <div class="peta-stat-item">
-                    <div class="stat-icon-wrap icon-green"><i class="fa-solid fa-school"></i></div>
+                    <div class="stat-icon-wrap icon-green">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
                     <div>
-                        <div class="peta-stat-label">Total Sekolah Anggota SIT</div>
-                        <div class="peta-stat-val" id="total-sekolah">-</div>
+                        <div class="peta-stat-label">Sekolah Anggota SIT</div>
+                        <div class="peta-stat-val" id="total-gratis">-</div>
                     </div>
                 </div>
+
                 <div class="peta-stat-item">
-                    <div class="stat-icon-wrap icon-amber"><i class="fa-solid fa-chalkboard-user"></i></div>
+                    <div class="stat-icon-wrap icon-amber">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
                     <div>
-                        <div class="peta-stat-label">Estimasi Pendidik SIT</div>
-                        <div class="peta-stat-val" id="total-pendidik">-</div>
+                        <div class="peta-stat-label">Total Pendidik SIT</div>
+                        <div class="peta-stat-val" id="total-bayar">-</div>
                     </div>
                 </div>
             </div>
@@ -535,7 +853,13 @@
 
             <div class="peta-footer-tip">
                 <i class="fa-solid fa-lightbulb" style="color: var(--gold-accent); margin-right: 6px;"></i>
-                <span><strong>Petunjuk Interaktif:</strong> Klik pada titik lingkaran wilayah di peta Provinsi Lampung untuk melihat jumlah sekolah dan pendidik SIT di daerah tersebut.</span>
+                <span><strong>Petunjuk Interaktif:</strong> Klik pada titik lingkaran lokasi di peta untuk melihat detail statistik jumlah sekolah dan anggota resmi di setiap Kabupaten/Kota se-Lampung.</span>
+            </div>
+
+            <div style="text-align: center; margin-top: 22px;">
+                <a href="#peta-sebaran" class="btn-cta-gold" style="padding: 11px 26px; font-size: 13px;">
+                    <i class="fa-solid fa-chart-pie"></i> Lihat Statistik Wilayah Lampung
+                </a>
             </div>
         </div>
     </div>
@@ -546,10 +870,18 @@
     <div class="container">
         <div class="footer-grid">
             <div class="footer-col footer-about">
-                <strong style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; color:#fff; display:block; margin-bottom:12px;">JSIT <span style="color:var(--gold-accent);">LAMPUNG</span></strong>
-                <p>Jaringan Sekolah Islam Terpadu (JSIT) Indonesia Wilayah Lampung merupakan organisasi profesi dan jaringan lembaga pendidikan Islam terpadu yang berkomitmen memajukan mutu pendidikan di Provinsi Lampung.</p>
-                <div class="footer-address">
-                    <strong>Sekretariat Wilayah:</strong> Bandar Lampung, Provinsi Lampung, Indonesia.
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+                    <strong style="font-family:'Plus Jakarta Sans',sans-serif; font-size:20px; color:#fff;">JSIT <span style="color:var(--gold-accent);">LAMPUNG</span></strong>
+                </div>
+                <p>Jaringan Sekolah Islam Terpadu (JSIT) Indonesia Wilayah Lampung adalah organisasi profesi dan jaringan sekolah Islam terpadu yang berkomitmen meningkatkan kompetensi pendidik serta mutu pendidikan di Provinsi Lampung.</p>
+                <div class="footer-address" style="display: flex; gap: 12px; align-items: flex-start; margin-top: 16px;">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Bandar+Lampung" target="_blank" rel="noopener noreferrer" style="color: var(--gold-accent); font-size: 18px; margin-top: 2px; flex-shrink: 0;" title="Buka Lokasi di Google Maps">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </a>
+                    <div>
+                        <strong style="color: #ffffff; display: block; font-size: 13px; margin-bottom: 3px;">Sekretariat Wilayah:</strong>
+                        <span>Kota Bandar Lampung, Provinsi Lampung, Indonesia.</span>
+                    </div>
                 </div>
             </div>
 
@@ -557,45 +889,57 @@
                 <h4>Navigasi Organisasi</h4>
                 <ul class="footer-links">
                     <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Tentang JSIT Lampung</a></li>
-                    <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Struktur Pengurus Wilayah</a></li>
+                    <li><a href="#tentang"><i class="fa-solid fa-angle-right"></i> Pengurus Wilayah Lampung</a></li>
                     <li><a href="#peta-sebaran"><i class="fa-solid fa-angle-right"></i> Pengurus Daerah Kab/Kota</a></li>
-                    <li><a href="#kontak"><i class="fa-solid fa-angle-right"></i> Pendaftaran Sekolah Anggota</a></li>
+                    <li><a href="#gabung"><i class="fa-solid fa-angle-right"></i> Pendaftaran Keanggotaan</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h4>Program &amp; Layanan</h4>
                 <ul class="footer-links">
-                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Pelatihan &amp; Sertifikasi Guru</a></li>
+                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Kanal Pelatihan Guru</a></li>
+                    <li><a href="#karya"><i class="fa-solid fa-angle-right"></i> Jurnal &amp; Publikasi Karya</a></li>
                     <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Standar Mutu &amp; Lisensi SIT</a></li>
-                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> Pramuka SIT Wilayah Lampung</a></li>
-                    <li><a href="#program"><i class="fa-solid fa-angle-right"></i> JSIT Peduli Lampung</a></li>
+                    <li><a href="#kegiatan"><i class="fa-solid fa-angle-right"></i> Kalender Kegiatan Tahunan</a></li>
+                    <li><a href="#peta-sebaran"><i class="fa-solid fa-angle-right"></i> Cek Keanggotaan JSIT</a></li>
                 </ul>
             </div>
 
             <div class="footer-col">
                 <h4>Hubungi Kami</h4>
-                <div class="footer-address">
-                    <p><i class="fa-solid fa-envelope" style="color:var(--gold-accent);"></i> info@jsitlampung.or.id</p>
-                    <p><i class="fa-solid fa-globe" style="color:var(--gold-accent);"></i> jsitlampung.or.id</p>
+                <div class="footer-address" style="margin-bottom: 15px;">
+                    <p style="margin-bottom: 8px;"><i class="fa-solid fa-envelope" style="color: var(--gold-accent);"></i> info@jsitlampung.or.id</p>
                 </div>
                 <div class="social-links">
-                    <a href="https://www.instagram.com" target="_blank" class="social-icon" title="Instagram JSIT Lampung"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="https://www.youtube.com" target="_blank" class="social-icon" title="YouTube JSIT Lampung"><i class="fa-brands fa-youtube"></i></a>
-                    <a href="https://www.facebook.com" target="_blank" class="social-icon" title="Facebook JSIT Lampung"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/" target="_blank" class="social-icon" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/" target="_blank" class="social-icon" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://t.me/" target="_blank" class="social-icon" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
                 </div>
             </div>
         </div>
     </div>
 
     <div class="footer-bottom">
-        <div class="container">
-            &copy; 2026 <strong>JSIT Wilayah Lampung (Jaringan Sekolah Islam Terpadu Indonesia)</strong>. Hak Cipta Dilindungi Undang-Undang.
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div>
+                &copy; 2026 <strong>JSIT Wilayah Lampung (Jaringan Sekolah Islam Terpadu)</strong>. Hak Cipta Dilindungi Undang-Undang.
+            </div>
+            <div style="display: flex; align-items: center; gap: 14px; font-size: 11px; color: #64748b;">
+                <div style="display: inline-flex; align-items: center; gap: 6px; opacity: 0.85;">
+                    <span style="color: #94a3b8;"><i class="fa-solid fa-palette" style="color: var(--gold-accent);"></i> Tema:</span>
+                    <a href="javascript:void(0)" onclick="selectThemeMode('auto')" style="color: #cbd5e1; text-decoration: none;">Auto</a> &bull;
+                    <a href="javascript:void(0)" onclick="selectThemeMode('pagi')" style="color: #cbd5e1; text-decoration: none;">Pagi</a> &bull;
+                    <a href="javascript:void(0)" onclick="selectThemeMode('siang')" style="color: #cbd5e1; text-decoration: none;">Siang</a> &bull;
+                    <a href="javascript:void(0)" onclick="selectThemeMode('sore')" style="color: #cbd5e1; text-decoration: none;">Sore</a> &bull;
+                    <a href="javascript:void(0)" onclick="selectThemeMode('malam')" style="color: #cbd5e1; text-decoration: none;">Malam</a>
+                </div>
+            </div>
         </div>
     </div>
 </footer>
 
-<!-- Scripts -->
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
